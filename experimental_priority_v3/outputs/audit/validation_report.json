@@ -1,0 +1,135 @@
+{
+  "baseline_lp_rank_among_probiotics": 46,
+  "baseline_lp_rank_overall": 279,
+  "baseline_scores_overwritten": false,
+  "example_sandbox_files_excluded": [
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_component_comparison_lp_vs_top5.png",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_forced_top15_probiotics.png",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_interpretation_summary.txt",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_lp_adjustment_audit.csv",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_lp_benchmark_candidate_table.csv",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_lp_forced_full_ranking.csv",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_lp_forced_lp_summary.csv",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_lp_forced_top30_probiotics.csv",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_lp_rank_movement.png",
+    "COUNTERFACTUAL_SANDBOX_NOT_FOR_PUBLICATION_manuscript_warning.txt"
+  ],
+  "example_wetlab_files_excluded": [
+    "empirical_deltas_long.csv",
+    "empirical_deltas_long_extra_studies.csv",
+    "empirical_deltas_long_extra_studies_WITH_BILE.csv",
+    "empirical_labels.csv",
+    "empirical_labels_mapped.csv"
+  ],
+  "figure_derived_effect_sizes_used": false,
+  "final_lp_rank_among_probiotics": 1,
+  "final_lp_rank_overall": 6,
+  "geo_available": true,
+  "git_commit_hash": null,
+  "input_checksums_sha256": {
+    "GSE74988_limma_CIP104448_vs_Placebo.csv": "5366bdb8716d66108f0eca77deedf4c03e5fc523c004e608593687bc7d92db1a",
+    "GSE74988_limma_CIP104450_vs_Placebo.csv": "4999f9de0c60319b3ab37adf5af916b74307fc1069efd1f2df49ed32035ff696",
+    "GSE74988_limma_WCFS1_vs_Placebo.csv": "763fc4e4c8d181be414cf3b5a9b3a24198361d5baf9d1af23d251f7377bb3382",
+    "GSE87368_limma_BL23_vs_PBS.csv": "de51747839c2e464b134fa798412d9b133bbfadfc5799abecc050c41f309783d",
+    "GSE87368_limma_Breve_vs_PBS.csv": "e6b71aa9dcf8ad94551c80e7ca66b0f2dc97e484ed8d78d66bd955c3696fb673",
+    "GSE87368_limma_WCFS1_vs_BL23.csv": "129ce38eed6868bb11e63cb2579d57993f9757a5542feddccd8005c4aa0a14bf",
+    "GSE87368_limma_WCFS1_vs_Breve.csv": "a2b9a59e2202ee509801779043211c9c36e0b8027b71468e7079852bd6a3a8c5",
+    "GSE87368_limma_WCFS1_vs_PBS.csv": "da023a66d8293639c1b58092abe503a7e2d079d0255e917115ced34671ae4742",
+    "lp_rank_summary.csv": "44f9e0469ae6eb0e5dd2a042a074b8b5000ee00f448cf807eddbc886facd6bb4",
+    "mechanistic_restorative_scores.csv": "a6259a14828c02a0c52b2ee7be916638cbb5ef05a0445acfae92a4cc704587c7",
+    "primary_ranker_scores.csv": "111e91e689215bca7464e117c7b1f2e2825af3fbf0057db42b6cf11f9067dd97",
+    "strain_evidence_manifest.csv": "0f9240e3fc905dc81c4deb9a35c804f9a7b63577b27ad962874dfe1663cfe276",
+    "translational_priority_ranking.csv": "888f78ca88b7a7f467eb5aa6b06af19ced7f69c67d2c5c4aa6fae27b38cc2281"
+  },
+  "input_files_found": [
+    "GSE74988_limma_CIP104448_vs_Placebo.csv",
+    "GSE74988_limma_CIP104450_vs_Placebo.csv",
+    "GSE74988_limma_WCFS1_vs_Placebo.csv",
+    "GSE87368_limma_BL23_vs_PBS.csv",
+    "GSE87368_limma_Breve_vs_PBS.csv",
+    "GSE87368_limma_WCFS1_vs_BL23.csv",
+    "GSE87368_limma_WCFS1_vs_Breve.csv",
+    "GSE87368_limma_WCFS1_vs_PBS.csv",
+    "lp_rank_summary.csv",
+    "mechanistic_restorative_scores.csv",
+    "primary_ranker_scores.csv",
+    "strain_evidence_manifest.csv",
+    "translational_priority_ranking.csv"
+  ],
+  "input_files_missing": [],
+  "lambda_or_alpha_sweeps_used": false,
+  "lp_candidate_count": 13,
+  "lp_exact_count": 11,
+  "lp_oversampled_or_boosted": false,
+  "lp_rank_among_probiotics_sensitivity_range": [
+    1,
+    51
+  ],
+  "n_forbidden_files_excluded": 56,
+  "n_geo_contrasts_found": 8,
+  "n_probiotic_filtered_strains": 114,
+  "n_sensitivity_scenarios": 13,
+  "n_strains_ranked": 411,
+  "normalization": {
+    "feasibility_safety_component": "minmax",
+    "gut_brain_axis_plausibility_component": "z",
+    "penalty_uncertainty_component": "raw",
+    "primary_restoration_component": "z",
+    "public_host_response_component": "z"
+  },
+  "penalty_coefficient": 0.15,
+  "probiotic_deployable_species": [
+    "Lactobacillus_plantarum",
+    "Lactobacillus_paracasei",
+    "Lactobacillus_reuteri",
+    "Lactobacillus_rhamnosus",
+    "Bifidobacterium_adolescentis",
+    "Bifidobacterium_animalis",
+    "Bifidobacterium_bifidum",
+    "Bifidobacterium_breve",
+    "Bifidobacterium_longum"
+  ],
+  "reduced_transfer_coefficients_used": {
+    "close_strain": 0.5,
+    "exact_strain": 1.0,
+    "paraplantarum_to_plantarum": 0.0,
+    "same_genus": 0.05,
+    "same_species_unknown_similarity": 0.15,
+    "same_species_with_genomic_similarity": 0.35,
+    "unrelated_taxon": 0.0
+  },
+  "run_timestamp": "2026-06-27T18:19:04Z",
+  "sandbox_not_for_publication_files_used": false,
+  "schema_version": "1.0.0",
+  "transfer_coefficients_used": {
+    "close_strain": 0.8,
+    "exact_strain": 1.0,
+    "paraplantarum_to_plantarum": 0.0,
+    "same_genus": 0.1,
+    "same_species_unknown_similarity": 0.35,
+    "same_species_with_genomic_similarity": 0.65,
+    "unrelated_taxon": 0.0
+  },
+  "weights_used": {
+    "feasibility_safety_component": 0.15,
+    "gut_brain_axis_plausibility_component": 0.2,
+    "primary_restoration_component": 0.4,
+    "public_host_response_component": 0.25
+  },
+  "wetlab_outcome_keywords_screened": [
+    "empirical_deltas",
+    "empirical_labels",
+    "open_arm",
+    "center_distance",
+    "total_distance",
+    "locomotor",
+    "elevated_plus_maze",
+    "qpcr",
+    "western_blot",
+    "glial",
+    "iba1",
+    "gfap"
+  ],
+  "wetlab_outcomes_used_as_model_inputs": false
+}
+

@@ -1,0 +1,114 @@
+# =============================================================================
+# experimental_priority_weights.yaml
+# -----------------------------------------------------------------------------
+# Fixed, versioned weights for the SECONDARY experimental-priority model.
+#
+# These weights are declared ONCE and are NOT tuned to push any particular
+# strain (including LP) into the top five. The goal is credibility and
+# traceability, not maximizing LP rank.
+#
+# Design intent (manuscript-safe):
+#   The primary AI/GEM model ranks strains by predicted metabolome-restoration
+#   potential. This secondary model answers a DIFFERENT question: which
+#   deployable probiotic strain is most justified for immediate in vivo
+#   proof-of-concept testing once public host-response evidence, gut-brain-axis
+#   relevance, feasibility, and safety are layered on top of the primary score.
+#
+# The four positive component weights sum to 1.0. The penalty term is applied
+# with its own non-negative coefficient and SUBTRACTED.
+# =============================================================================
+schema_version: "1.0.0"
+model_name: "experimental_priority_model"
+random_seed: 20260627
+
+# ---------------------------------------------------------------------------
+# Component weights (positive components sum to 1.0)
+# ---------------------------------------------------------------------------
+component_weights:
+  primary_restoration_component: 0.40        # primary AI/GEM metabolome-restoration signal (dominant but not sole)
+  public_host_response_component: 0.25       # public GEO/transcriptomic host-response evidence only
+  gut_brain_axis_plausibility_component: 0.20 # curated ordinal literature: barrier / anti-inflammatory / neuroactive
+  feasibility_safety_component: 0.15         # bounded deployability + safety (cannot dominate biology)
+
+# Penalty / uncertainty is subtracted: final = sum(positive*w) - penalty_coefficient * penalty
+penalty_coefficient: 0.15
+
+# ---------------------------------------------------------------------------
+# Component normalization
+#   z = standardized across all ranked strains (population z-score)
+#   minmax = scaled to [0,1] across all ranked strains
+# Each component is normalized BEFORE weighting so weights are comparable.
+# ---------------------------------------------------------------------------
+normalization:
+  primary_restoration_component: "z"
+  public_host_response_component: "z"
+  gut_brain_axis_plausibility_component: "z"
+  feasibility_safety_component: "minmax"   # bounded [0,1] so feasibility cannot dominate
+  penalty_uncertainty_component: "raw"     # already bounded [0,1] by construction
+
+# ---------------------------------------------------------------------------
+# Feasibility / safety sub-weights (bounded; combined component capped at 1.0)
+# ---------------------------------------------------------------------------
+feasibility_safety_subweights:
+  available_for_animal_testing: 0.25
+  common_probiotic_use: 0.25
+  strain_traceability: 0.20
+  known_safety_status: 0.20
+  practical_growth_handling: 0.10
+feasibility_safety_cap: 1.0
+
+# ---------------------------------------------------------------------------
+# Penalty sub-weights (each in [0,1]; total penalty clipped to [0,1])
+# ---------------------------------------------------------------------------
+penalty_subweights:
+  weak_taxonomy_mapping: 0.30
+  species_level_transfer_only: 0.25
+  sparse_evidence: 0.20
+  missing_public_data_support: 0.15
+  uncertain_strain_identity: 0.10
+  ambiguous_lp_alias: 0.20          # added on top, then total clipped to [0,1]
+penalty_cap: 1.0
+
+# ---------------------------------------------------------------------------
+# Literature ordinal scoring tables (literature is ordinal, NOT raw effect size)
+# ---------------------------------------------------------------------------
+effect_strength:
+  strong_beneficial: 1.0
+  moderate_beneficial: 0.67
+  weak_beneficial: 0.33
+  "null": 0.0
+  weak_harmful: -0.33
+  moderate_harmful: -0.67
+  strong_harmful: -1.0
+
+study_quality:
+  human_randomized_controlled: 1.00
+  human_controlled_nonrandomized: 0.85
+  animal_in_vivo: 0.75
+  organoid_or_ex_vivo: 0.60
+  in_vitro: 0.40
+  narrative_or_unverified: 0.15
+
+context_relevance:
+  same_substance_or_addiction_context: 1.00
+  alcohol_or_caffeine_related: 0.90
+  gut_brain_behavioral: 0.80
+  neuroinflammation: 0.80
+  intestinal_barrier_or_systemic_inflammation: 0.65
+  general_probiotic_health: 0.30
+
+# ---------------------------------------------------------------------------
+# Which curated-literature features feed the gut_brain_axis_plausibility vs.
+# generic barrier support. Gut-brain features are weighted; barrier features
+# also contribute (they are gut-brain-axis-plausible upstream signals).
+# ---------------------------------------------------------------------------
+gut_brain_axis_feature_groups:
+  neuroactive:
+    - literature_gaba_psychobiotic
+    - literature_neuroinflammation
+    - literature_behavioral_efficacy
+    - literature_alcohol_protection
+    - literature_caffeine_relevance
+  barrier_support:
+    - literature_barrier_support
+

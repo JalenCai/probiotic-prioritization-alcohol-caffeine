@@ -1,0 +1,9 @@
+deliverable,source_file,source_origin,transformation,scientific_note
+Figure1A_PCA,Figure1A_PCA.png,Google Drive direct panel,trim whitespace and place full width,source text retained
+Figure1B_volcano,Figure1B_volcano.png,Google Drive direct panel,trim whitespace and place full width,source text retained
+Figure1C_top_metabolites,Figure1C_top_metabolites.png,Google Drive direct panel,trim whitespace and place full width,source text retained
+Figure1D_downregulated_pathways,Figure1E_up_enrichment.png,Google Drive direct panel,content-based remap plus trim,filename was reversed relative to biological content
+Figure1E_upregulated_pathways,Figure1D_down_enrichment.png,Google Drive direct panel,content-based remap plus trim,filename was reversed relative to biological content
+Figure2A-C,Figure2_source.png,recovered 3840x2160 manuscript composite,crop panels and place full width,older composite retained as reference only
+Figure3A-B,reported overlap counts,manuscript/results,vector redraw,down overlap 2 and up overlap 7
+Figure3C,Alcohol_Caffeine_common_metabolites.xlsx Venn sheet,Google Drive workbook,log10 plus row z-score plus average-linkage clustering,9 metabolites by 16 samples

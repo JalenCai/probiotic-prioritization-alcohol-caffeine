@@ -1,0 +1,123 @@
+# =============================================================================
+# evidence_schema.yaml
+# -----------------------------------------------------------------------------
+# Declares the allowed shape of every evidence input and, critically, what is
+# FORBIDDEN as a model input. Scripts validate against this schema and refuse
+# to ingest anything that violates it.
+# =============================================================================
+schema_version: "1.0.0"
+
+# ---------------------------------------------------------------------------
+# Allowed evidence source types (anything else is excluded + logged).
+# ---------------------------------------------------------------------------
+allowed_source_types:
+  - primary_ranker            # primary AI/GEM metabolome-restoration score
+  - public_transcriptomics    # GEO RMA/limma host-response contrasts
+  - curated_literature        # ordinal/categorical literature statements
+  - feasibility_safety        # predeclared deployability criteria
+
+# ---------------------------------------------------------------------------
+# FORBIDDEN as model inputs (validated by 00_validate_inputs.py).
+# Files matching these are written to the excluded_inputs manifest and never
+# read into the model. This enforces the manuscript hard-restrictions.
+# ---------------------------------------------------------------------------
+forbidden_source_types:
+  - wetlab_behavioral         # EPM/open-field/locomotor outcomes
+  - wetlab_qpcr               # qPCR expression outcomes
+  - wetlab_molecular          # western blot / ELISA / biochemical outcomes
+  - wetlab_glial_image        # glial/IHC image-derived measurements
+  - figure_image_effect_size  # quantitative effect sizes read off figures
+  - counterfactual_sandbox    # LP-forcing counterfactual sandbox outputs
+
+forbidden_filename_substrings:
+  - SANDBOX_NOT_FOR_PUBLICATION
+  - COUNTERFACTUAL
+  - forced
+  - lp_forcing
+  - oversample
+  - lambda_sweep
+  - alpha_sweep
+
+# Files/keywords that indicate wet-lab outcome data (never model inputs)
+wetlab_outcome_keywords:
+  - empirical_deltas
+  - empirical_labels
+  - open_arm
+  - center_distance
+  - total_distance
+  - locomotor
+  - elevated_plus_maze
+  - qpcr
+  - western_blot
+  - glial
+  - iba1
+  - gfap
+
+# ---------------------------------------------------------------------------
+# Curated-literature manifest schema (data/literature/strain_evidence_manifest.csv)
+# Literature statements are ordinal/categorical ONLY; effect_value is an ordinal
+# code from effect_strength, never a raw quantitative experimental measurement.
+# ---------------------------------------------------------------------------
+literature_manifest_required_columns:
+  - source_id
+  - source_type
+  - publication_year
+  - organism
+  - model_context
+  - substance_context
+  - intervention_taxon
+  - intervention_strain
+  - normalized_species
+  - normalized_strain
+  - feature_name
+  - effect_direction      # ordinal code (effect_strength key)
+  - effect_value          # ordinal numeric mapped from effect_direction
+  - effect_scale          # must be "ordinal" (or *_pending_raw_*); never "raw_measurement"
+  - raw_or_curated        # must be curated_ordinal
+  - study_quality
+  - context_relevance
+  - strain_match_weight
+  - sample_size
+  - notes
+
+# effect_scale values that are allowed for scoring
+allowed_effect_scales:
+  - ordinal
+  - curated_ordinal
+
+# effect_scale values that disqualify a row from contributing a score
+pending_effect_scales:
+  - ordinal_pending_raw_reanalysis
+  - local_outcome_pending_raw_data
+  - raw_required
+
+# ---------------------------------------------------------------------------
+# GEO contrast (limma topTable) schema
+# ---------------------------------------------------------------------------
+geo_contrast_required_columns:
+  - gene_symbol
+  - logFC
+  - t
+  - P.Value
+  - adj.P.Val
+  - strain
+  - comparator
+  - dataset
+
+# Evidence transfer levels reported on every output row
+evidence_levels:
+  - exact_strain
+  - close_strain
+  - species_level_transfer
+  - genus_level_transfer
+  - no_transferable_evidence
+
+# ---------------------------------------------------------------------------
+# Global guarantees asserted in the audit report
+# ---------------------------------------------------------------------------
+guarantees:
+  wetlab_outcomes_used_as_model_inputs: false
+  sandbox_not_for_publication_files_used: false
+  baseline_scores_overwritten: false
+  lp_oversampled_or_boosted: false
+

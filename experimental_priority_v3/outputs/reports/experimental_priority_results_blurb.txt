@@ -1,0 +1,30 @@
+Secondary experimental-priority model (Results).
+
+In the primary AI/GEM metabolome-restoration ranking, Lactiplantibacillus
+plantarum was not the highest-ranked strain (best LP overall rank 279 of
+411; best LP rank among the 114 probiotic-deployable strains 46). After
+integrating public host-response transcriptomics, gut-brain-axis plausibility,
+feasibility, and safety, LP rose to overall rank 6 and rank 1
+among probiotic-deployable strains for the top-ranked L. plantarum strain in the
+secondary experimental-priority model. This improvement was driven by independent,
+publicly auditable evidence - convergent host-response transcriptomics across the
+L. plantarum interventions in GSE74988 and GSE87368 (including exact-strain WCFS1
+data) and curated, ordinal gut-brain-axis literature - together with the species'
+established deployability and safety profile, rather than by any LP-specific boost,
+oversampling, or counterfactual forcing. Notably the model applied no preferential
+treatment to the exact-strain WCFS1 model: where a strain's only public evidence
+was its own less-favourable contrast it was ranked accordingly, confirming the
+absence of hidden LP weighting. Across 13 predeclared sensitivity
+scenarios the LP rank among probiotic-deployable strains spanned
+1-51, and removing the curated literature or the
+public host-response evidence returned LP toward its baseline position - making the
+evidence dependence explicit rather than asserted.
+
+These results do not claim that LP is the best overall anti-addiction probiotic,
+and they do not use LP as validation of the primary AI model. Rather, LP emerged
+as a top experimental-priority benchmark once host-response evidence, gut-brain-
+axis relevance, feasibility, and safety were layered onto the primary score, which
+justified selecting LP for initial in vivo proof-of-concept testing. Direct in
+vivo validation of the top metabolome-ranked candidates from the primary model
+remains important future work.
+

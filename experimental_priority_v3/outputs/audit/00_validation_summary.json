@@ -1,0 +1,23 @@
+{
+  "checksums": {
+    "GSE74988_limma_CIP104448_vs_Placebo.csv": "5366bdb8716d66108f0eca77deedf4c03e5fc523c004e608593687bc7d92db1a",
+    "GSE74988_limma_CIP104450_vs_Placebo.csv": "4999f9de0c60319b3ab37adf5af916b74307fc1069efd1f2df49ed32035ff696",
+    "GSE74988_limma_WCFS1_vs_Placebo.csv": "763fc4e4c8d181be414cf3b5a9b3a24198361d5baf9d1af23d251f7377bb3382",
+    "GSE87368_limma_BL23_vs_PBS.csv": "de51747839c2e464b134fa798412d9b133bbfadfc5799abecc050c41f309783d",
+    "GSE87368_limma_Breve_vs_PBS.csv": "e6b71aa9dcf8ad94551c80e7ca66b0f2dc97e484ed8d78d66bd955c3696fb673",
+    "GSE87368_limma_WCFS1_vs_BL23.csv": "129ce38eed6868bb11e63cb2579d57993f9757a5542feddccd8005c4aa0a14bf",
+    "GSE87368_limma_WCFS1_vs_Breve.csv": "a2b9a59e2202ee509801779043211c9c36e0b8027b71468e7079852bd6a3a8c5",
+    "GSE87368_limma_WCFS1_vs_PBS.csv": "da023a66d8293639c1b58092abe503a7e2d079d0255e917115ced34671ae4742",
+    "lp_rank_summary.csv": "44f9e0469ae6eb0e5dd2a042a074b8b5000ee00f448cf807eddbc886facd6bb4",
+    "mechanistic_restorative_scores.csv": "a6259a14828c02a0c52b2ee7be916638cbb5ef05a0445acfae92a4cc704587c7",
+    "primary_ranker_scores.csv": "111e91e689215bca7464e117c7b1f2e2825af3fbf0057db42b6cf11f9067dd97",
+    "strain_evidence_manifest.csv": "0f9240e3fc905dc81c4deb9a35c804f9a7b63577b27ad962874dfe1663cfe276",
+    "translational_priority_ranking.csv": "888f78ca88b7a7f467eb5aa6b06af19ced7f69c67d2c5c4aa6fae27b38cc2281"
+  },
+  "geo_available": true,
+  "n_forbidden_excluded": 56,
+  "n_geo_contrasts_found": 8,
+  "n_required_found": 5,
+  "n_required_missing": 0
+}
+

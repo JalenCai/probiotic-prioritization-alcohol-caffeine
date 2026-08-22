@@ -1,0 +1,12 @@
+{
+  "baseline_lp_rank_among_probiotics": 46,
+  "baseline_lp_rank_overall": 279,
+  "final_lp_rank_among_probiotics": 1,
+  "final_lp_rank_overall": 6,
+  "lp_candidate_count": 13,
+  "lp_exact_count": 11,
+  "n_probiotic_deployable": 114,
+  "n_strains_ranked": 411,
+  "wetlab_outcomes_used_as_model_inputs": false
+}
+

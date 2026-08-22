@@ -1,0 +1,42 @@
+Secondary experimental-priority model (Methods).
+
+The primary AI/genome-scale metabolic (GEM) ranker scored 411 gut and probiotic
+strains by predicted metabolome-restoration potential against the shared
+alcohol/caffeine metabolite signature. To prioritise a single strain for initial
+in vivo proof-of-concept testing, we built a separate, deterministic
+experimental-priority model that integrates the primary score with independent,
+publicly auditable evidence. The model combines four positively weighted,
+normalised components - primary metabolome restoration (weight 0.4),
+public host-response transcriptomics (weight 0.25),
+gut-brain-axis plausibility from curated ordinal literature
+(weight 0.2), and bounded
+feasibility/safety (weight 0.15) - minus a bounded
+uncertainty penalty (coefficient 0.15). All weights,
+transfer coefficients, gene sets, and evidence-scoring tables are fixed in
+versioned configuration files and were declared a priori; none were tuned to move
+any strain into a target rank.
+
+Public host-response evidence was derived only from GEO transcriptomic datasets
+GSE74988 (human duodenal biopsy; subject-blocked limma for the crossover design)
+and GSE87368 (mouse colon; comparator-aware contrasts), processed by RMA and
+limma. Curated host-response gene sets spanning epithelial-barrier integrity,
+tight junctions, mucus and mucosal repair, inflammatory activation and
+suppression, eicosanoid signalling, oxidative-stress response, and neuroimmune
+relevance were scored as orientation-aware signed statistics. Literature evidence
+was encoded as ordinal/categorical effect strengths weighted by study quality and
+context relevance; literature statements were never treated as raw quantitative
+measurements. Evidence measured on a specific intervention strain was transferred
+to candidate strains using explicit bounded transfer coefficients
+(exact strain = 1.0;
+species-level = 0.35;
+genus-level = 0.1). Strict taxonomy
+parsing distinguished Lactiplantibacillus plantarum from L. paraplantarum;
+paraplantarum was never counted as exact L. plantarum and could not inherit
+plantarum evidence (coefficient 0). Each ranked strain reports its exact/species/
+genus transfer level and coefficient. No wet-lab behavioural, qPCR, molecular, or
+glial-image outcomes were used as model inputs, and no figure-derived effect sizes
+were used. Baseline primary scores and ranks were preserved read-only and never
+overwritten. Robustness was assessed across 13 predeclared sensitivity
+scenarios (component ablations, exact-strain-only transfer, reduced transfer
+coefficients, removal of LP-specific evidence, and leave-one-evidence-source-out).
+

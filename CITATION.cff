@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the accompanying manuscript."
+title: "Probiotic prioritization for alcohol and caffeine exposure: code, data, and figures"
+type: software
+authors:
+  - family-names: Cai
+    given-names: Jalen
+version: 0.9.1
+date-released: 2026-08-21
+license: MIT
+repository-code: "https://github.com/JalenCai/probiotic-prioritization-alcohol-caffeine"
+url: "https://github.com/JalenCai/probiotic-prioritization-alcohol-caffeine"
+abstract: >-
+  Companion code, compact derived data, and figure builds for a staged
+  computational-to-experimental study of shared fecal metabolomic signatures
+  across alcohol and caffeine exposure. Includes the primary genome-scale
+  metabolic and machine-learning model that ranks strains by predicted
+  metabolome-restoration potential, and a separate fixed-weight
+  experimental-priority model that selects a deployable probiotic benchmark
+  for initial in vivo proof-of-concept testing without using local wet-lab
+  outcomes.
+keywords:
+  - gut microbiota
+  - microbiota-gut-brain axis
+  - untargeted metabolomics
+  - genome-scale metabolic modeling
+  - AGORA2
+  - probiotics
+  - Lactiplantibacillus plantarum
+  - alcohol
+  - caffeine
+# DOI: not yet minted. Archive tag v1.0.0 to Zenodo, then uncomment and fill in
+# the concept DOI below, and update the manuscript data-availability statement.
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Zenodo archive of release v1.0.0"

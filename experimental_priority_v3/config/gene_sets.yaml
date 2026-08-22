@@ -1,0 +1,94 @@
+# =============================================================================
+# gene_sets.yaml
+# -----------------------------------------------------------------------------
+# Host-response gene sets scored against public GEO/transcriptomic contrasts.
+#
+# Each set declares:
+#   genes:              HGNC-style symbols (matched case-insensitively to limma
+#                       topTable gene_symbol; mouse symbols upper-cased on load)
+#   favorable_direction: "up"   -> up-regulation by the probiotic is favorable
+#                        "down" -> down-regulation by the probiotic is favorable
+#                        "neutral" -> magnitude only (absolute modulation), not
+#                                     signed into the favorable host-response score
+#   include_in_host_response: whether the oriented score feeds the
+#                       public_host_response_component (neutral sets are
+#                       reported for coverage but excluded from the signed score)
+#
+# Orientation rationale: barrier integrity, mucus/epithelial repair,
+# anti-inflammatory/repair, inflammatory suppression, and oxidative-stress
+# RESPONSE up = favorable; inflammatory ACTIVATION and pro-inflammatory
+# eicosanoid signaling down = favorable; TLR and neuroimmune sets are
+# context-ambiguous and scored as magnitude-only (reported, not signed).
+# =============================================================================
+schema_version: "1.0.0"
+
+gene_sets:
+  epithelial_barrier:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [EPCAM, KRT8, KRT18, KRT19, VIL1, CDH1, CTNNB1, ITGA6, LAMB3, CLDN1, OCLN]
+
+  tight_junction:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [TJP1, TJP2, TJP3, OCLN, CLDN1, CLDN3, CLDN4, CLDN7, JAM2, F11R]
+
+  cell_cell_adhesion:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [CDH1, CTNNB1, DSG2, DSC2, EPCAM, ITGB4, ITGA6, JUP, PKP3, CLDN7]
+
+  mucus_barrier:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [MUC1, MUC2, MUC3A, MUC4, MUC13, TFF3, AGR2, SPDEF, FCGBP, CLCA1]
+
+  mucosal_repair:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [AREG, EREG, TGFB1, TGFBR1, TGFBR2, MMP2, MMP7, TIMP1, REG3A, REG3G, KRT19]
+
+  inflammatory_activation:
+    favorable_direction: down
+    include_in_host_response: true
+    genes: [TNF, IL1B, IL6, CXCL8, CCL2, NLRP3, PTGS2, NOS2, NFKB1, RELA, STAT3]
+
+  inflammatory_suppression:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [IL10, TGFB1, SOCS1, SOCS3, NFKBIA, TNFAIP3, PPARG, FOXP3, CTLA4]
+
+  anti_inflammatory_repair:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [IL10, TGFB1, TGFBR1, TGFBR2, AREG, EREG, REG3A, REG3G, TIMP1, NFKBIA, TNFAIP3]
+
+  eicosanoid_regulation:
+    favorable_direction: down
+    include_in_host_response: true
+    genes: [PTGS1, PTGS2, PTGES, PTGER4, ALOX5, ALOX12, ALOX15, PLA2G4A, HPGD, CYP4F3]
+
+  oxidative_stress_response:
+    favorable_direction: up
+    include_in_host_response: true
+    genes: [NFE2L2, HMOX1, NQO1, SOD1, SOD2, CAT, GPX1, GCLC, GCLM, TXNRD1]
+
+  tlr_signaling:
+    favorable_direction: neutral
+    include_in_host_response: false
+    genes: [TLR2, TLR4, TLR5, MYD88, TICAM1, TRAF6, IRAK1, NFKB1, RELA, MAPK14]
+
+  neuroimmune_relevance:
+    favorable_direction: neutral
+    include_in_host_response: false
+    genes: [BDNF, SLC6A4, GAD1, GAD2, HTR1A, HTR2A, IL10, TNF, IL1B, NFKB1, TLR4]
+
+# Statistic used to summarize each gene set within a contrast.
+# "mean_signed_statistic" = mean of the limma moderated t-statistic (sign =
+# direction of regulation); robust to scale differences across datasets.
+summary_statistic: mean_signed_statistic
+
+# Minimum fraction of a gene set that must be present in a contrast for the set
+# to contribute a signed score (else the set is recorded as low-coverage).
+min_coverage_fraction: 0.50
+

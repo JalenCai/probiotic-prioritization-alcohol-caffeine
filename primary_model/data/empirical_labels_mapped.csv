@@ -1,0 +1,199 @@
+study_id,strain_id,label,n_targets_matched,n_obs_total,model_id_guess,model_id_exact,genus,species,model_id_fallback,model_id
+MDPI_Foods10_1435,Lacticaseibacillus paracasei,-1.0441584824970156,4,4,M_Lacticaseibacillus_paracasei,,Lacticaseibacillus,paracasei,,
+MDPI_Foods10_1435,Lacticaseibacillus rhamnosus,0.1437740189617027,4,4,M_Lacticaseibacillus_rhamnosus,,Lacticaseibacillus,rhamnosus,,
+MDPI_Foods10_1435,Ligilactobacillus salivarius,0.8259867246207985,4,4,M_Ligilactobacillus_salivarius,,Ligilactobacillus,salivarius,,
+MDPI_Foods10_1435,Limosilactobacillus fermentum,0.0078198926896378,4,4,M_Limosilactobacillus_fermentum,,Limosilactobacillus,fermentum,,
+MDPI_Foods10_1435,Limosilactobacillus reuteri,0.0665778462248734,4,4,M_Limosilactobacillus_reuteri,,Limosilactobacillus,reuteri,,
+PMC9486989_FA,Bifidobacterium adolescentis DSM20083T,-0.7298784726308292,2,2,M_Bifidobacterium_adolescentis_DSM20083T,,Bifidobacterium,adolescentis,M_Bifidobacterium_adolescentis_ATCC_15703,M_Bifidobacterium_adolescentis_ATCC_15703
+PMC9486989_FA,Bifidobacterium adolescentis L2-32,1.4878433006139704,2,2,M_Bifidobacterium_adolescentis_L2_32,M_Bifidobacterium_adolescentis_L2_32,Bifidobacterium,adolescentis,M_Bifidobacterium_adolescentis_ATCC_15703,M_Bifidobacterium_adolescentis_L2_32
+PMC9486989_FA,Bifidobacterium adolescentis L2-52,0.9476847959502256,2,2,M_Bifidobacterium_adolescentis_L2_52,,Bifidobacterium,adolescentis,M_Bifidobacterium_adolescentis_ATCC_15703,M_Bifidobacterium_adolescentis_ATCC_15703
+PMC9486989_FA,Bifidobacterium adolescentis L2-78,1.4958339887288734,2,2,M_Bifidobacterium_adolescentis_L2_78,,Bifidobacterium,adolescentis,M_Bifidobacterium_adolescentis_ATCC_15703,M_Bifidobacterium_adolescentis_ATCC_15703
+PMC9486989_FA,Bifidobacterium animalis T1-817,-2.3851771876436865,2,2,M_Bifidobacterium_animalis_T1_817,,Bifidobacterium,animalis,M_Bifidobacterium_animalis_ERR2221337,M_Bifidobacterium_animalis_ERR2221337
+PMC9486989_FA,Bifidobacterium bifidum T2-106,0.3083707994546107,2,2,M_Bifidobacterium_bifidum_T2_106,,Bifidobacterium,bifidum,M_Bifidobacterium_bifidum_156B,M_Bifidobacterium_bifidum_156B
+PMC9486989_FA,Bifidobacterium bifidum T2-126,-0.0626306512657685,2,2,M_Bifidobacterium_bifidum_T2_126,,Bifidobacterium,bifidum,M_Bifidobacterium_bifidum_156B,M_Bifidobacterium_bifidum_156B
+PMC9486989_FA,Bifidobacterium longum DSM20219T,-0.2199474462937094,2,2,M_Bifidobacterium_longum_DSM20219T,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+PMC9486989_FA,Bifidobacterium longum L2-40,0.2515807023103461,2,2,M_Bifidobacterium_longum_L2_40,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+PMC9486989_FA,Bifidobacterium longum T2-133,0.0775657307943705,2,2,M_Bifidobacterium_longum_T2_133,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+PMC9486989_FA,Bifidobacterium longum T2-150,0.1736377236872366,2,2,M_Bifidobacterium_longum_T2_150,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+PMC9486989_FA,Bifidobacterium longum T2-159,0.2506834456226014,2,2,M_Bifidobacterium_longum_T2_159,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+PMC9486989_FA,Bifidobacterium longum T2-97,0.5578875349972561,2,2,M_Bifidobacterium_longum_T2_97,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+PMC9486989_FA,Collinsella aerofaciens DSM3979T,-2.153454264325501,2,2,M_Collinsella_aerofaciens_DSM3979T,,Collinsella,aerofaciens,,
+ST001688,Acidaminococcus fermentans DSMZ 20731,-4.444714520900589,5,5,M_Acidaminococcus_fermentans_DSMZ_20731,,Acidaminococcus,fermentans,,
+ST001688,Acidaminococcus intestini D21 BEI HM-81,-1.9244881864252013,7,9,M_Acidaminococcus_intestini_D21_BEI_HM_81,,Acidaminococcus,intestini,,
+ST001688,Acidaminococcus sp. HPA0509 BEI HM-853,-0.8987429083056396,7,8,M_Acidaminococcus_sp_HPA0509_BEI_HM_853,,Acidaminococcus,sp,,
+ST001688,Akkermansia muciniphila ATCC BAA-835,0.7144803796434114,9,10,M_Akkermansia_muciniphila_ATCC_BAA_835,M_Akkermansia_muciniphila_ATCC_BAA_835,Akkermansia,muciniphila,M_Akkermansia_muciniphila_ATCC_BAA_835,M_Akkermansia_muciniphila_ATCC_BAA_835
+ST001688,Anaerococcus lactolyticus CC31C BEI HM-1034,-2.480321669234457,9,35,M_Anaerococcus_lactolyticus_CC31C_BEI_HM_1034,,Anaerococcus,lactolyticus,,
+ST001688,Anaerostipes caccae DSMZ 14662,3.332173797238453,6,7,M_Anaerostipes_caccae_DSMZ_14662,,Anaerostipes,caccae,,
+ST001688,Anaerostipes sp. 3_2_56FAA BEI HM-220 904a,2.3161567076477723,7,8,M_Anaerostipes_sp_3_2_56FAA_BEI_HM_220_904a,,Anaerostipes,sp,,
+ST001688,Anaerostipes sp. 3_2_56FAA BEI HM-220 904b,0.3774761499403017,6,6,M_Anaerostipes_sp_3_2_56FAA_BEI_HM_220_904b,,Anaerostipes,sp,,
+ST001688,Anaerotruncus colihominis DSMZ 17241,-4.481974935629185,5,5,M_Anaerotruncus_colihominis_DSMZ_17241,,Anaerotruncus,colihominis,,
+ST001688,Atopobium parvulum CC14Z BEI HM-1035,-2.9010139377354505,5,5,M_Atopobium_parvulum_CC14Z_BEI_HM_1035,,Atopobium,parvulum,,
+ST001688,Bacillus sp. 7_6_55CFAA_CT2 BEI HM-231,2.696334698802876,7,8,M_Bacillus_sp_7_6_55CFAA_CT2_BEI_HM_231,,Bacillus,sp,,
+ST001688,Bacteroides caccae ATCC 43185,-0.737752679673302,5,5,M_Bacteroides_caccae_ATCC_43185,,Bacteroides,caccae,,
+ST001688,Bacteroides caccae CL03T12C61 BEI HM-728,0.2386242857820393,5,5,M_Bacteroides_caccae_CL03T12C61_BEI_HM_728,,Bacteroides,caccae,,
+ST001688,Bacteroides cellulosilyticus CL02T12C19 BEI HM-726,-0.6693944127552368,5,5,M_Bacteroides_cellulosilyticus_CL02T12C19_BEI_HM_726,,Bacteroides,cellulosilyticus,,
+ST001688,Bacteroides cellulosilyticus DSMZ 14838,-6.098858208512289,4,4,M_Bacteroides_cellulosilyticus_DSMZ_14838,,Bacteroides,cellulosilyticus,,
+ST001688,Bacteroides coprophilus DSMZ 18228,-0.8093160734273191,5,5,M_Bacteroides_coprophilus_DSMZ_18228,,Bacteroides,coprophilus,,
+ST001688,Bacteroides dorei 5_1_36/D4 BEI HM-29,-1.0476481354714566,6,8,M_Bacteroides_dorei_5_1_36_D4_BEI_HM_29,,Bacteroides,dorei,,
+ST001688,Bacteroides dorei CL02T00C15 BEI HM-717,-0.3451543866247493,5,5,M_Bacteroides_dorei_CL02T00C15_BEI_HM_717,,Bacteroides,dorei,,
+ST001688,Bacteroides dorei CL02T12C06 BEI HM-719,0.7936904170449727,6,8,M_Bacteroides_dorei_CL02T12C06_BEI_HM_719,,Bacteroides,dorei,,
+ST001688,Bacteroides dorei CL03T12C01 BEI HM-718,-0.4939194710041403,5,5,M_Bacteroides_dorei_CL03T12C01_BEI_HM_718,,Bacteroides,dorei,,
+ST001688,Bacteroides dorei DSMZ 17855,-2.6462846839858742,6,6,M_Bacteroides_dorei_DSMZ_17855,,Bacteroides,dorei,,
+ST001688,Bacteroides eggerthii ATCC 27754,1.376082897229685,10,17,M_Bacteroides_eggerthii_ATCC_27754,,Bacteroides,eggerthii,,
+ST001688,Bacteroides finegoldii CL09T03C10 BEI HM-727,-7.162172112201764,5,5,M_Bacteroides_finegoldii_CL09T03C10_BEI_HM_727,,Bacteroides,finegoldii,,
+ST001688,Bacteroides finegoldii DSMZ 17565,-0.1897047705921669,10,17,M_Bacteroides_finegoldii_DSMZ_17565,,Bacteroides,finegoldii,,
+ST001688,Bacteroides fragilis 3_1_12 BEI HM-20,-0.3952711290035884,5,5,M_Bacteroides_fragilis_3_1_12_BEI_HM_20,,Bacteroides,fragilis,,
+ST001688,Bacteroides fragilis CL03T12C07 BEI HM-714,-1.3609532315107238,5,5,M_Bacteroides_fragilis_CL03T12C07_BEI_HM_714,,Bacteroides,fragilis,,
+ST001688,Bacteroides fragilis CL05T00C42 BEI HM-711,-0.4369223278479011,5,5,M_Bacteroides_fragilis_CL05T00C42_BEI_HM_711,,Bacteroides,fragilis,,
+ST001688,Bacteroides fragilis CL07T12C05 BEI HM-710,-0.6578072777456265,5,5,M_Bacteroides_fragilis_CL07T12C05_BEI_HM_710,,Bacteroides,fragilis,,
+ST001688,Bacteroides fragilis NCTC 9343,-0.9552695447997924,7,10,M_Bacteroides_fragilis_NCTC_9343,,Bacteroides,fragilis,,
+ST001688,Bacteroides intestinalis DSMZ 17393,-0.5259110068793014,5,5,M_Bacteroides_intestinalis_DSMZ_17393,,Bacteroides,intestinalis,,
+ST001688,Bacteroides ovatus 3_8_47FAA BEI HM-222,0.9826185253727924,5,5,M_Bacteroides_ovatus_3_8_47FAA_BEI_HM_222,,Bacteroides,ovatus,,
+ST001688,Bacteroides ovatus ATCC 8483,-0.5622777164964591,5,5,M_Bacteroides_ovatus_ATCC_8483,,Bacteroides,ovatus,,
+ST001688,Bacteroides plebeius DSMZ 17135,0.9057119393664492,7,9,M_Bacteroides_plebeius_DSMZ_17135,,Bacteroides,plebeius,,
+ST001688,Bacteroides salyersiae CL02T12C01 BEI HM-725,0.3606512110160324,5,5,M_Bacteroides_salyersiae_CL02T12C01_BEI_HM_725,,Bacteroides,salyersiae,,
+ST001688,Bacteroides sp. 1_1_30 BEI HM-22,-2.4784673329416456,5,5,M_Bacteroides_sp_1_1_30_BEI_HM_22,,Bacteroides,sp,,
+ST001688,Bacteroides sp. 1_1_6 BEI HM-23,-1.5764433605843216,5,5,M_Bacteroides_sp_1_1_6_BEI_HM_23,,Bacteroides,sp,,
+ST001688,Bacteroides sp. 2_1_16 BEI HM-58,-1.810154880860598,5,5,M_Bacteroides_sp_2_1_16_BEI_HM_58,,Bacteroides,sp,,
+ST001688,Bacteroides sp. 2_1_22 BEI HM-18,-1.3361773137960578,5,5,M_Bacteroides_sp_2_1_22_BEI_HM_18,,Bacteroides,sp,,
+ST001688,Bacteroides sp. 3_1_19 BEI HM-19,0.7014036654118083,6,8,M_Bacteroides_sp_3_1_19_BEI_HM_19,,Bacteroides,sp,,
+ST001688,Bacteroides sp. 4_1_36 BEI HM-258,-0.7263461961084959,5,5,M_Bacteroides_sp_4_1_36_BEI_HM_258,,Bacteroides,sp,,
+ST001688,Bacteroides sp. 9_1_42FAA BEI HM-27,-0.4079866301597345,5,5,M_Bacteroides_sp_9_1_42FAA_BEI_HM_27,,Bacteroides,sp,,
+ST001688,Bacteroides sp. D20 BEI HM-189,-0.6479130350888912,5,5,M_Bacteroides_sp_D20_BEI_HM_189,,Bacteroides,sp,,
+ST001688,Bacteroides stercoris ATCC 43183,-0.2163789801867821,5,5,M_Bacteroides_stercoris_ATCC_43183,,Bacteroides,stercoris,,
+ST001688,Bacteroides stercoris CC31F BEI HM-1036,-0.2753562815617226,5,5,M_Bacteroides_stercoris_CC31F_BEI_HM_1036,,Bacteroides,stercoris,,
+ST001688,Bacteroides thetaiotaomicron 3730,-0.0748369034902779,5,5,M_Bacteroides_thetaiotaomicron_3730,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 3731,-0.4327091750455405,5,5,M_Bacteroides_thetaiotaomicron_3731,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 633,-0.6230933569262241,5,5,M_Bacteroides_thetaiotaomicron_633,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 7330,0.0807917866898447,5,5,M_Bacteroides_thetaiotaomicron_7330,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 7853,0.0882746255490689,5,5,M_Bacteroides_thetaiotaomicron_7853,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 8702,-0.6674945886092936,5,5,M_Bacteroides_thetaiotaomicron_8702,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 8713,-0.6485929125645361,5,5,M_Bacteroides_thetaiotaomicron_8713,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 8736,-1.0946816859141486,5,5,M_Bacteroides_thetaiotaomicron_8736,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron 940,0.2439198058401749,5,5,M_Bacteroides_thetaiotaomicron_940,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron VPI 5482,-2.371596709700223,10,17,M_Bacteroides_thetaiotaomicron_VPI_5482,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron wh302,-6.276258455347059,5,5,M_Bacteroides_thetaiotaomicron_wh302,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides thetaiotaomicron wh305,-2.040727883237659,6,7,M_Bacteroides_thetaiotaomicron_wh305,,Bacteroides,thetaiotaomicron,,
+ST001688,Bacteroides uniformis ATCC 8492,-1.4071005376288328,9,14,M_Bacteroides_uniformis_ATCC_8492,,Bacteroides,uniformis,,
+ST001688,Bacteroides vulgatus ATCC 8482,-0.0468868762615699,6,8,M_Bacteroides_vulgatus_ATCC_8482,,Bacteroides,vulgatus,,
+ST001688,Bacteroides vulgatus CL09T03C04 BEI HM-720,-1.5677619644085263,5,5,M_Bacteroides_vulgatus_CL09T03C04_BEI_HM_720,,Bacteroides,vulgatus,,
+ST001688,Bacteroides xylanoisolvens XB1A DSMZ 18836,-2.3977239766032192,5,5,M_Bacteroides_xylanoisolvens_XB1A_DSMZ_18836,,Bacteroides,xylanoisolvens,,
+ST001688,Bifidobacterium adolescentis L2-32,-0.321657857570252,5,5,M_Bifidobacterium_adolescentis_L2_32,M_Bifidobacterium_adolescentis_L2_32,Bifidobacterium,adolescentis,M_Bifidobacterium_adolescentis_ATCC_15703,M_Bifidobacterium_adolescentis_L2_32
+ST001688,Bifidobacterium bifidum DSMZ 20456,1.0379852550195152,6,6,M_Bifidobacterium_bifidum_DSMZ_20456,,Bifidobacterium,bifidum,M_Bifidobacterium_bifidum_156B,M_Bifidobacterium_bifidum_156B
+ST001688,Bifidobacterium breve DSMZ 20213,0.0178237761889363,7,9,M_Bifidobacterium_breve_DSMZ_20213,,Bifidobacterium,breve,M_Bifidobacterium_breve_12L,M_Bifidobacterium_breve_12L
+ST001688,Bifidobacterium breve UCC2003,0.8427304296454036,8,9,M_Bifidobacterium_breve_UCC2003,,Bifidobacterium,breve,M_Bifidobacterium_breve_12L,M_Bifidobacterium_breve_12L
+ST001688,Bifidobacterium catenulatum DSMZ 16992,-0.7547622770900528,8,10,M_Bifidobacterium_catenulatum_DSMZ_16992,,Bifidobacterium,catenulatum,M_Bifidobacterium_catenulatum_DSM_16992,M_Bifidobacterium_catenulatum_DSM_16992
+ST001688,Bifidobacterium dentium ATCC 27678,-0.3771060537835891,8,9,M_Bifidobacterium_dentium_ATCC_27678,M_Bifidobacterium_dentium_ATCC_27678,Bifidobacterium,dentium,M_Bifidobacterium_dentium_ATCC_27678,M_Bifidobacterium_dentium_ATCC_27678
+ST001688,Bifidobacterium gallicum DSMZ 20093,0.7556632448860682,8,9,M_Bifidobacterium_gallicum_DSMZ_20093,,Bifidobacterium,gallicum,M_Bifidobacterium_gallicum_DSM_20093,M_Bifidobacterium_gallicum_DSM_20093
+ST001688,Bifidobacterium infantis ATCC 15697,0.0935327513725229,5,5,M_Bifidobacterium_infantis_ATCC_15697,,Bifidobacterium,infantis,,
+ST001688,Bifidobacterium longum NCC 2705,-0.7344784988371136,6,6,M_Bifidobacterium_longum_NCC_2705,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+ST001688,Bifidobacterium longum reuter ATCC 55813,0.2316354907018135,6,8,M_Bifidobacterium_longum_reuter_ATCC_55813,,Bifidobacterium,longum,M_Bifidobacterium_longum_BG7,M_Bifidobacterium_longum_BG7
+ST001688,Bifidobacterium pseudocatenulatum DSMZ 20438,-1.2973822947265663,7,30,M_Bifidobacterium_pseudocatenulatum_DSMZ_20438,,Bifidobacterium,pseudocatenulatum,M_Bifidobacterium_pseudocatenulatum_DSM_20438,M_Bifidobacterium_pseudocatenulatum_DSM_20438
+ST001688,Blautia hansenii DSMZ 20583,-3.5502275886634598,10,11,M_Blautia_hansenii_DSMZ_20583,,Blautia,hansenii,,
+ST001688,Blautia producta DMSZ 2950,0.9578791464531238,8,10,M_Blautia_producta_DMSZ_2950,,Blautia,producta,,
+ST001688,Catenibacterium mitsuokai DSMZ 15897,-0.2693907343571936,5,5,M_Catenibacterium_mitsuokai_DSMZ_15897,,Catenibacterium,mitsuokai,,
+ST001688,Citrobacter portucalensis 30_2 BEI HM-34,-0.8553309506384146,10,16,M_Citrobacter_portucalensis_30_2_BEI_HM_34,,Citrobacter,portucalensis,,
+ST001688,Citrobacter portucalensis 4_7_47CFAA BEI HM-299,0.7019521516155864,10,14,M_Citrobacter_portucalensis_4_7_47CFAA_BEI_HM_299,,Citrobacter,portucalensis,,
+ST001688,Citrobacter youngae ATCC 29220,-0.929048494078133,10,16,M_Citrobacter_youngae_ATCC_29220,,Citrobacter,youngae,,
+ST001688,Clostridiales sp. 3_1_39B/D5 BEI HM-84,0.9458546649294884,8,10,M_Clostridiales_sp_3_1_39B_D5_BEI_HM_84,,Clostridiales,sp,,
+ST001688,Clostridioides difficile ATCC BAA-1801,3.0280223845717016,9,24,M_Clostridioides_difficile_ATCC_BAA_1801,,Clostridioides,difficile,,
+ST001688,Clostridioides difficile BI9,1.9077941367187623,9,10,M_Clostridioides_difficile_BI9,,Clostridioides,difficile,,
+ST001688,Clostridioides difficile M68,2.578333250701685,9,19,M_Clostridioides_difficile_M68,,Clostridioides,difficile,,
+ST001688,Clostridium aldenense WAL-18727 BEI HM-307,-4.301590679539428,5,5,M_Clostridium_aldenense_WAL_18727_BEI_HM_307,,Clostridium,aldenense,,
+ST001688,Clostridium asparagiforme DSMZ 15981,2.679393044148884,7,8,M_Clostridium_asparagiforme_DSMZ_15981,,Clostridium,asparagiforme,,
+ST001688,Clostridium bolteae ATCC BAA-613,2.900233318064184,7,8,M_Clostridium_bolteae_ATCC_BAA_613,,Clostridium,bolteae,,
+ST001688,Clostridium bolteae CC43_001B BEI HM-1038,2.63485032048,7,8,M_Clostridium_bolteae_CC43_001B_BEI_HM_1038,,Clostridium,bolteae,,
+ST001688,Clostridium bolteae WAL-14578 BEI HM-318,3.803937281909134,7,8,M_Clostridium_bolteae_WAL_14578_BEI_HM_318,,Clostridium,bolteae,,
+ST001688,Clostridium cadaveris CC40_001C BEI HM-1039,2.0387417105773835,9,12,M_Clostridium_cadaveris_CC40_001C_BEI_HM_1039,,Clostridium,cadaveris,,
+ST001688,Clostridium cadaveris CC44_001G BEI HM-1040,3.139709797176148,10,13,M_Clostridium_cadaveris_CC44_001G_BEI_HM_1040,,Clostridium,cadaveris,,
+ST001688,Clostridium cadaveris CC88A BEI HM-1041,-1.1166905807107064,10,12,M_Clostridium_cadaveris_CC88A_BEI_HM_1041,,Clostridium,cadaveris,,
+ST001688,Clostridium citroniae WAL-17108 BEI HM-315,3.821388323051497,7,8,M_Clostridium_citroniae_WAL_17108_BEI_HM_315,,Clostridium,citroniae,,
+ST001688,Clostridium clostridioforme 2_1_49FAA BEI HM-306,1.431426489043583,8,10,M_Clostridium_clostridioforme_2_1_49FAA_BEI_HM_306,,Clostridium,clostridioforme,,
+ST001688,Clostridium clostridioforme WAL-7855 BEI HM-317,1.105910294859087,8,10,M_Clostridium_clostridioforme_WAL_7855_BEI_HM_317,,Clostridium,clostridioforme,,
+ST001688,Clostridium hathewayi WAL-18680 BEI HM-308,-2.092215412849071,7,10,M_Clostridium_hathewayi_WAL_18680_BEI_HM_308,,Clostridium,hathewayi,,
+ST001688,Clostridium hylemonae DSMZ 15053,-0.8572446756258205,6,6,M_Clostridium_hylemonae_DSMZ_15053,,Clostridium,hylemonae,,
+ST001688,Clostridium leptum DSMZ 753,-0.6359177251308966,7,9,M_Clostridium_leptum_DSMZ_753,,Clostridium,leptum,,
+ST001688,Clostridium perfringens,0.8047264595271726,7,9,M_Clostridium_perfringens,,Clostridium,perfringens,,
+ST001688,Clostridium perfringens WAL-14572 BEI HM-310,2.4528149081009447,9,11,M_Clostridium_perfringens_WAL_14572_BEI_HM_310,,Clostridium,perfringens,,
+ST001688,Clostridium saccharolyticum WM1 DSMZ 2544,-1.54475455950359,6,7,M_Clostridium_saccharolyticum_WM1_DSMZ_2544,,Clostridium,saccharolyticum,,
+ST001688,Clostridium scindens ATCC 35704,0.1895308705117111,8,17,M_Clostridium_scindens_ATCC_35704,,Clostridium,scindens,,
+ST001688,Clostridium sp. KLE 1755 BEI HM-1033,0.4443172890630088,7,9,M_Clostridium_sp_KLE_1755_BEI_HM_1033,,Clostridium,sp,,
+ST001688,Clostridium spiroforme DSMZ 1552 M1,2.681312731955364,7,8,M_Clostridium_spiroforme_DSMZ_1552_M1,,Clostridium,sp,,
+ST001688,Clostridium spiroforme DSMZ 1552 M2,3.2768336574538823,7,8,M_Clostridium_spiroforme_DSMZ_1552_M2,,Clostridium,sp,,
+ST001688,Clostridium sporogenes ATCC 15579,-4.079161814701757,10,12,M_Clostridium_sporogenes_ATCC_15579,,Clostridium,sp,,
+ST001688,Clostridium symbiosum BEI HM-309,1.299090544725369,6,7,M_Clostridium_symbiosum_BEI_HM_309,,Clostridium,symbiosum,,
+ST001688,Clostridium symbiosum WAL 14673 BEI HM-319,-4.315049030666689,8,34,M_Clostridium_symbiosum_WAL_14673_BEI_HM_319,,Clostridium,symbiosum,,
+ST001688,Collinsella aerofaciens ATCC 25986,2.047632835825333,9,16,M_Collinsella_aerofaciens_ATCC_25986,,Collinsella,aerofaciens,,
+ST001688,Coprococcus comes ATCC 27758,2.805724151457186,6,7,M_Coprococcus_comes_ATCC_27758,,Coprococcus,comes,,
+ST001688,Coprococcus sp. HPP0048 BEI HM-794,-4.529307841226518,5,5,M_Coprococcus_sp_HPP0048_BEI_HM_794,,Coprococcus,sp,,
+ST001688,Coprococcus sp. HPP0074 BEI HM-793,-2.988537397030861,5,5,M_Coprococcus_sp_HPP0074_BEI_HM_793,,Coprococcus,sp,,
+ST001688,Desulfovibrio piger ATCC 29098 M1,0.5934617445879868,7,18,M_Desulfovibrio_piger_ATCC_29098_M1,,Desulfovibrio,piger,,
+ST001688,Desulfovibrio piger ATCC 29098 M2,0.9478768461154196,7,18,M_Desulfovibrio_piger_ATCC_29098_M2,,Desulfovibrio,piger,,
+ST001688,Dorea formicigenerans ATCC 27755,-0.8185968862539263,6,6,M_Dorea_formicigenerans_ATCC_27755,,Dorea,formicigenerans,,
+ST001688,Dorea longicatena DSMZ 13814,-2.491793523452082,6,8,M_Dorea_longicatena_DSMZ_13814,,Dorea,longicatena,,
+ST001688,Edwardsiella tarda ATCC 23685,-3.0360266574120134,5,5,M_Edwardsiella_tarda_ATCC_23685,,Edwardsiella,tarda,,
+ST001688,Eggerthella lenta DSMZ 2243,-1.8736052545262456,6,8,M_Eggerthella_lenta_DSMZ_2243,,Eggerthella,lenta,,
+ST001688,Enterobacter cancerogenus ATCC 35316,-1.09741180006968,10,16,M_Enterobacter_cancerogenus_ATCC_35316,,Enterobacter,cancerogenus,,
+ST001688,Enterococcus faecalis TX1322 BEI HM-202,4.542183301225736,10,16,M_Enterococcus_faecalis_TX1322_BEI_HM_202,,Enterococcus,faecalis,,
+ST001688,Enterococcus faecalis TX2137 BEI HM-432,4.076084891027684,6,7,M_Enterococcus_faecalis_TX2137_BEI_HM_432,,Enterococcus,faecalis,,
+ST001688,Enterococcus faecium ERV165 BEI HM-970,3.813440592137204,6,7,M_Enterococcus_faecium_ERV165_BEI_HM_970,,Enterococcus,faecium,,
+ST001688,Enterococcus faecium TX1330 BEI HM-204,3.935937222846442,6,7,M_Enterococcus_faecium_TX1330_BEI_HM_204,,Enterococcus,faecium,,
+ST001688,Escherichia coli MG-1655 ATCC 7000926,2.2011735038261264,6,8,M_Escherichia_coli_MG_1655_ATCC_7000926,,Escherichia,coli,,
+ST001688,Eubacterium eligens DSMZ 3376,-1.126702701850841,8,11,M_Eubacterium_eligens_DSMZ_3376,,Eubacterium,eligens,M_Eubacterium_eligens_ATCC_27750,M_Eubacterium_eligens_ATCC_27750
+ST001688,Eubacterium rectale ATCC 33656,1.1857673878410369,10,12,M_Eubacterium_rectale_ATCC_33656,M_Eubacterium_rectale_ATCC_33656,Eubacterium,rectale,M_Eubacterium_rectale_ATCC_33656,M_Eubacterium_rectale_ATCC_33656
+ST001688,Eubacterium siraeum DSMZ 15702,1.0942367689502897,6,8,M_Eubacterium_siraeum_DSMZ_15702,,Eubacterium,siraeum,M_Eubacterium_siraeum_70_3,M_Eubacterium_siraeum_70_3
+ST001688,Eubacterium ventriosum DSMZ 3988,4.717765872461406,6,7,M_Eubacterium_ventriosum_DSMZ_3988,,Eubacterium,ventriosum,M_Eubacterium_ventriosum_ATCC_27560,M_Eubacterium_ventriosum_ATCC_27560
+ST001688,Facklamia sp. HGF4 BEI HM-289,0.1413596992386837,6,8,M_Facklamia_sp_HGF4_BEI_HM_289,,Facklamia,sp,,
+ST001688,Faecalibacterium prausnitzii A2-165 DSMZ 17677,0.5425504980394351,7,18,M_Faecalibacterium_prausnitzii_A2_165_DSMZ_17677,,Faecalibacterium,prausnitzii,M_Faecalibacterium_prausnitzii_A2_165,M_Faecalibacterium_prausnitzii_A2_165
+ST001688,Faecalibacterium prausnitzii KLE1255 BEI HM-473,0.1403222303741517,7,18,M_Faecalibacterium_prausnitzii_KLE1255_BEI_HM_473,,Faecalibacterium,prausnitzii,M_Faecalibacterium_prausnitzii_A2_165,M_Faecalibacterium_prausnitzii_A2_165
+ST001688,Fusobacterium nucleatum CTI-2 BEI HM-993,-1.4180185942265855,10,12,M_Fusobacterium_nucleatum_CTI_2_BEI_HM_993,,Fusobacterium,nucleatum,,
+ST001688,Fusobacterium nucleatum subsp. animalis D11 BEI HM-75,-5.139356631396068,6,6,M_Fusobacterium_nucleatum_subsp_animalis_D11_BEI_HM_75,,Fusobacterium,nucleatum,,
+ST001688,Fusobacterium ulcerans 12-1B BEI HM-57,-2.6333195694306037,10,11,M_Fusobacterium_ulcerans_12_1B_BEI_HM_57,,Fusobacterium,ulcerans,,
+ST001688,Granulicatella adiacens DSMZ 9848,3.7315812544335296,6,7,M_Granulicatella_adiacens_DSMZ_9848,,Granulicatella,adiacens,,
+ST001688,Holdemanella biformis DSMZ 3989,5.142596397135286,6,7,M_Holdemanella_biformis_DSMZ_3989,,Holdemanella,biformis,,
+ST001688,Holdemania filiformis DSMZ 12042,-0.2818891588897091,6,6,M_Holdemania_filiformis_DSMZ_12042,,Holdemania,filiformis,,
+ST001688,Hungatella hathewayi DSM 13479,1.5182377095969957,7,7,M_Hungatella_hathewayi_DSM_13479,,Hungatella,hathewayi,,
+ST001688,Intestinibacter bartlettii DSM 16795,5.701180716534117,7,8,M_Intestinibacter_bartlettii_DSM_16795,,Intestinibacter,bartlettii,,
+ST001688,Lachnospiraceae sp. 1_4_56FAA BEI HM-161,-2.660980959332584,6,8,M_Lachnospiraceae_sp_1_4_56FAA_BEI_HM_161,,Lachnospiraceae,sp,,
+ST001688,Lachnospiraceae sp. 2_1_58FAA BEI HM-154,2.689389035940663,6,7,M_Lachnospiraceae_sp_2_1_58FAA_BEI_HM_154,,Lachnospiraceae,sp,,
+ST001688,Lachnospiraceae sp. 7_1_58FAA BEI HM-153,-0.1032063716450238,7,9,M_Lachnospiraceae_sp_7_1_58FAA_BEI_HM_153,,Lachnospiraceae,sp,,
+ST001688,Lactobacillus paracasei subspecies paracasei ATCC BAA-52,0.736428794057668,6,7,M_Lactobacillus_paracasei_subspecies_paracasei_ATCC_BAA_52,,Lactobacillus,paracasei,M_Lactobacillus_paracasei_32G,M_Lactobacillus_paracasei_32G
+ST001688,Lactobacillus plantarum ATCC BAA-793,5.322812886278936,6,7,M_Lactobacillus_plantarum_ATCC_BAA_793,,Lactobacillus,plantarum,M_Lactobacillus_plantarum_16,M_Lactobacillus_plantarum_16
+ST001688,Lactobacillus reuteri CF48-3A BEI HM-102,2.924668333654591,6,7,M_Lactobacillus_reuteri_CF48_3A_BEI_HM_102,,Lactobacillus,reuteri,M_Lactobacillus_reuteri_100_23,M_Lactobacillus_reuteri_100_23
+ST001688,Lactobacillus reuteri F275 ATCC 23272,1.8747223775988149,6,8,M_Lactobacillus_reuteri_F275_ATCC_23272,,Lactobacillus,reuteri,M_Lactobacillus_reuteri_100_23,M_Lactobacillus_reuteri_100_23
+ST001688,Lactobacillus rhamnosus GG ATCC 53103,4.877672657497387,6,7,M_Lactobacillus_rhamnosus_GG_ATCC_53103,M_Lactobacillus_rhamnosus_GG_ATCC_53103,Lactobacillus,rhamnosus,M_Lactobacillus_rhamnosus_ATCC_21052,M_Lactobacillus_rhamnosus_GG_ATCC_53103
+ST001688,Lactobacillus rhamnosus LMS2-1 BEI HM-106,3.83166032182253,6,7,M_Lactobacillus_rhamnosus_LMS2_1_BEI_HM_106,,Lactobacillus,rhamnosus,M_Lactobacillus_rhamnosus_ATCC_21052,M_Lactobacillus_rhamnosus_ATCC_21052
+ST001688,Lactobacillus ruminis ATCC 25644,5.096410526067288,6,7,M_Lactobacillus_ruminis_ATCC_25644,M_Lactobacillus_ruminis_ATCC_25644,Lactobacillus,ruminis,M_Lactobacillus_ruminis_ATCC_25644,M_Lactobacillus_ruminis_ATCC_25644
+ST001688,Lactococcus lactis DSMZ 20729,1.9741312604294805,6,7,M_Lactococcus_lactis_DSMZ_20729,,Lactococcus,lactis,,
+ST001688,Marvinbryantia formatexigens DSMZ 14469,-1.3146076185399065,9,10,M_Marvinbryantia_formatexigens_DSMZ_14469,,Marvinbryantia,formatexigens,,
+ST001688,Mitsuokella multacida DSMZ 20544,-1.4957928593121723,10,16,M_Mitsuokella_multacida_DSMZ_20544,,Mitsuokella,multacida,,
+ST001688,Muribaculum intestinale DSMZ 28989 YL27,-0.0878926520201581,7,9,M_Muribaculum_intestinale_DSMZ_28989_YL27,,Muribaculum,intestinale,,
+ST001688,Parabacteroides distasonis ATCC 8503,0.1913048709455984,10,17,M_Parabacteroides_distasonis_ATCC_8503,M_Parabacteroides_distasonis_ATCC_8503,Parabacteroides,distasonis,M_Parabacteroides_distasonis_ATCC_8503,M_Parabacteroides_distasonis_ATCC_8503
+ST001688,Parabacteroides goldsteinii CC87F BEI HM-1050,-1.7278219793355325,5,5,M_Parabacteroides_goldsteinii_CC87F_BEI_HM_1050,,Parabacteroides,goldsteinii,M_Parabacteroides_goldsteinii_CL02T12C30,M_Parabacteroides_goldsteinii_CL02T12C30
+ST001688,Parabacteroides johnsonii DSMZ 18315,0.0770320701572631,10,12,M_Parabacteroides_johnsonii_DSMZ_18315,,Parabacteroides,johnsonii,M_Parabacteroides_johnsonii_CL02T12C29,M_Parabacteroides_johnsonii_CL02T12C29
+ST001688,Parabacteroides merdae ATCC 43184,0.0257948338426312,9,10,M_Parabacteroides_merdae_ATCC_43184,M_Parabacteroides_merdae_ATCC_43184,Parabacteroides,merdae,M_Parabacteroides_merdae_ATCC_43184,M_Parabacteroides_merdae_ATCC_43184
+ST001688,Parabacteroides merdae CL09T00C40 BEI HM-729,0.0280796407407653,9,20,M_Parabacteroides_merdae_CL09T00C40_BEI_HM_729,,Parabacteroides,merdae,M_Parabacteroides_merdae_ATCC_43184,M_Parabacteroides_merdae_ATCC_43184
+ST001688,Parabacteroides sp. D13 BEI HM-77,0.996134239991757,6,8,M_Parabacteroides_sp_D13_BEI_HM_77,,Parabacteroides,sp,M_Parabacteroides_sp_ASF519,M_Parabacteroides_sp_ASF519
+ST001688,Peptostreptococcus sp. CC14N BEI HM-1051,-2.062246907390823,5,5,M_Peptostreptococcus_sp_CC14N_BEI_HM_1051,,Peptostreptococcus,sp,,
+ST001688,Prevotella buccae D17,2.328059571458048,7,9,M_Prevotella_buccae_D17,,Prevotella,buccae,,
+ST001688,Prevotella buccalis ATCC 35310,1.513722839486923,9,12,M_Prevotella_buccalis_ATCC_35310,,Prevotella,buccalis,,
+ST001688,Prevotella oralis CC98A BEI HM-1054,1.4863768892383566,9,12,M_Prevotella_oralis_CC98A_BEI_HM_1054,,Prevotella,oralis,,
+ST001688,Prevotella oralis HGA0225 BEI HM-849,1.4158480656049124,9,12,M_Prevotella_oralis_HGA0225_BEI_HM_849,,Prevotella,oralis,,
+ST001688,Proteus penneri ATCC 35198,-2.1852037523551457,10,15,M_Proteus_penneri_ATCC_35198,,Proteus,penneri,,
+ST001688,Providencia rustigianii DSM 4541,-1.8528070324185864,11,14,M_Providencia_rustigianii_DSM_4541,,Providencia,rustigianii,,
+ST001688,Providencia stuartii ATCC 25827,-1.7420260596896917,10,16,M_Providencia_stuartii_ATCC_25827,,Providencia,stuartii,,
+ST001688,Roseburia inulinivorans DSMZ 16841,3.4997198760494213,7,8,M_Roseburia_inulinivorans_DSMZ_16841,,Roseburia,inulinivorans,M_Roseburia_inulinivorans_DSM_16841,M_Roseburia_inulinivorans_DSM_16841
+ST001688,Ruminococcaceae sp. D16 BEI HM-79,-2.938890711608137,9,10,M_Ruminococcaceae_sp_D16_BEI_HM_79,,Ruminococcaceae,sp,,
+ST001688,Ruminococcus bromii ATCC 27255,-0.6671344076924991,9,10,M_Ruminococcus_bromii_ATCC_27255,,Ruminococcus,bromii,,
+ST001688,Ruminococcus gnavus ATCC 29149,-2.0231243523159845,5,5,M_Ruminococcus_gnavus_ATCC_29149,,Ruminococcus,gnavus,,
+ST001688,Ruminococcus gnavus CC55_001C BEI HM-1056,-1.1053373968044815,9,14,M_Ruminococcus_gnavus_CC55_001C_BEI_HM_1056,,Ruminococcus,gnavus,,
+ST001688,Ruminococcus lactaris CC59_002D BEI HM-1057,-0.7009818172830777,6,6,M_Ruminococcus_lactaris_CC59_002D_BEI_HM_1057,,Ruminococcus,lactaris,,
+ST001688,Ruminococcus torques ATCC 27756,-1.034580799783475,9,10,M_Ruminococcus_torques_ATCC_27756,,Ruminococcus,torques,,
+ST001688,Slackia exigua ATCC 700122,-0.8979671121815642,8,17,M_Slackia_exigua_ATCC_700122,,Slackia,exigua,,
+ST001688,Streptococcus parasanguinis CC87K BEI HM-1060,0.5916678288809049,7,9,M_Streptococcus_parasanguinis_CC87K_BEI_HM_1060,,Streptococcus,parasanguinis,,
+ST001688,Streptococcus thermophilus LMD-9 ATCC 19258,2.3355895552755404,6,8,M_Streptococcus_thermophilus_LMD_9_ATCC_19258,,Streptococcus,thermophilus,,
+ST001688,Subdoligranulum variabile DSMZ 15176,-0.5764321003125181,9,10,M_Subdoligranulum_variabile_DSMZ_15176,,Subdoligranulum,variabile,,
+ST001688,Tyzzerella nexilis DSM 1787,0.6262891148082765,6,6,M_Tyzzerella_nexilis_DSM_1787,,Tyzzerella,nexilis,,
+ST001688,Varibaculum cambriense AB12_3 BEI HM-1190,-4.922632344897363,5,5,M_Varibaculum_cambriense_AB12_3_BEI_HM_1190,,Varibaculum,cambriense,,
+ST001688,Veillonella sp. HPA0037 BEI HM-850,0.5823610134347175,9,31,M_Veillonella_sp_HPA0037_BEI_HM_850,,Veillonella,sp,,
+

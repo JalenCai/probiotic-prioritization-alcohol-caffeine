@@ -1,0 +1,3 @@
+# Byte-for-byte preservation. Line-ending normalization would invalidate the
+# hashes recorded in CHECKSUMS.sha256 for anyone who clones this repository.
+* -text

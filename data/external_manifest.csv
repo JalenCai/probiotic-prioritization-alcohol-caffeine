@@ -1,0 +1,6 @@
+resource,purpose,redistribution,release_action
+Song_Supplementary_Table_S4,caffeine metabolite input,verify license,scripted download plus checksum
+Ricci_Table_1,FA comparison input,verify license,scripted extraction plus checksum
+AGORA2_or_model_database,strain feature input,do not assume redistributable,document version and retrieval
+GEO_host_response,public host-response evidence,prefer accession-based retrieval,record accession and checksums
+animal_level_data,behavior_qPCR_microscopy,authorization required,deposit with DOI or controlled link

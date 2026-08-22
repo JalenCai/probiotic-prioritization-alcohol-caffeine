@@ -1,0 +1,117 @@
+# =============================================================================
+# strain_transfer_rules.yaml
+# -----------------------------------------------------------------------------
+# Explicit taxonomy + cross-strain evidence-transfer rules.
+#
+# Public host-response evidence (GEO) and curated literature are measured on
+# SPECIFIC intervention strains. When transferring that evidence to a candidate
+# model strain we apply an explicit, bounded transfer coefficient. Evidence is
+# only ever counted as "exact-strain" when the candidate strain identity
+# matches the evidence strain identity.
+#
+# HARD RULE: Lactiplantibacillus paraplantarum is NEVER treated as exact
+# L. plantarum. paraplantarum -> plantarum evidence is excluded (coefficient 0).
+# =============================================================================
+schema_version: "1.0.0"
+
+# ---------------------------------------------------------------------------
+# Transfer coefficients by match type (bounded [0,1])
+# ---------------------------------------------------------------------------
+transfer_coefficients:
+  exact_strain: 1.00                     # candidate strain id == evidence strain id
+  close_strain: 0.80                     # same species, documented close/typed strain relationship
+  same_species_with_genomic_similarity: 0.65
+  same_species_unknown_similarity: 0.35  # species-level transfer (penalized elsewhere)
+  same_genus: 0.10
+  unrelated_taxon: 0.00
+  paraplantarum_to_plantarum: 0.00       # EXPLICIT exclusion
+
+# Reduced-coefficient scenario (used only by sensitivity analysis 06)
+reduced_transfer_coefficients:
+  exact_strain: 1.00
+  close_strain: 0.50
+  same_species_with_genomic_similarity: 0.35
+  same_species_unknown_similarity: 0.15
+  same_genus: 0.05
+  unrelated_taxon: 0.00
+  paraplantarum_to_plantarum: 0.00
+
+# ---------------------------------------------------------------------------
+# Taxonomy normalization
+# ---------------------------------------------------------------------------
+lactobacillus_genus_aliases:
+  - lactobacillus
+  - lactiplantibacillus
+  - lacticaseibacillus
+
+lp_species_aliases:
+  - "lactiplantibacillus plantarum"
+  - "lactobacillus plantarum"
+  - "l. plantarum"
+
+# Strain tokens recognized as known L. plantarum strains (for exact matching)
+known_lp_strains:
+  wcfs1: WCFS1
+  cip104448: CIP104448
+  cip48: CIP48
+  cip104450: CIP104450
+  tifn101: TIFN101
+  lp815: Lp815
+  lp05: Lp05
+  ps128: PS128
+  mb452: MB452
+  lp01: LP01
+  p9: P9
+
+# Species explicitly excluded from exact-plantarum mapping
+excluded_from_exact_plantarum:
+  - paraplantarum
+  - pentosus        # sister species, not plantarum
+  - paraplantarum_subsp
+
+# ---------------------------------------------------------------------------
+# Probiotic-deployable species allowlist.
+# This reproduces the primary model's `rank_among_probiotics` population:
+# a candidate is probiotic-deployable iff its normalized genus_species is in
+# this allowlist. Used for the probiotic-filtered ranking and (in part) the
+# feasibility/safety component. Explicit and versioned by design.
+# ---------------------------------------------------------------------------
+probiotic_deployable_species:
+  - Lactobacillus_plantarum
+  - Lactobacillus_paracasei
+  - Lactobacillus_reuteri
+  - Lactobacillus_rhamnosus
+  - Bifidobacterium_adolescentis
+  - Bifidobacterium_animalis
+  - Bifidobacterium_bifidum
+  - Bifidobacterium_breve
+  - Bifidobacterium_longum
+
+# ---------------------------------------------------------------------------
+# GEO intervention-strain -> taxonomy map.
+# Used to assign each public-host-response contrast to a normalized taxon so it
+# can be transferred to candidate model strains. logFC/limma values are public
+# transcriptomic evidence only (never wet-lab behavioral/qPCR/molecular).
+# ---------------------------------------------------------------------------
+geo_intervention_strains:
+  WCFS1:
+    genus: Lactobacillus
+    species: plantarum
+    strain: WCFS1
+  CIP104448:
+    genus: Lactobacillus
+    species: plantarum
+    strain: CIP104448
+  CIP104450:
+    genus: Lactobacillus
+    species: plantarum
+    strain: CIP104450
+  BL23:
+    genus: Lacticaseibacillus
+    species: casei
+    strain: BL23
+  Breve:
+    genus: Bifidobacterium
+    species: breve
+    strain: Breve
+

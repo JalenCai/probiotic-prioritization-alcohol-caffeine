@@ -1,0 +1,4 @@
+accession,organism,platform_type,design,intervention_strains,comparator,processing,staged_contrasts,role,notes
+GSE74988,Homo sapiens,Affymetrix (RMA),crossover (subject-blocked limma),L. plantarum WCFS1; CIP104448; CIP104450,Placebo,RMA + subject-blocked limma,GSE74988_limma_WCFS1_vs_Placebo.csv; GSE74988_limma_CIP104448_vs_Placebo.csv; GSE74988_limma_CIP104450_vs_Placebo.csv,public_host_response_input,Human duodenal biopsy transcriptomics; WCFS1 provides exact-strain LP evidence
+GSE87368,Mus musculus,Affymetrix (RMA),comparator-aware,L. plantarum WCFS1; L. casei BL23; B. breve,PBS/vehicle,RMA + limma,GSE87368_limma_WCFS1_vs_PBS.csv; GSE87368_limma_BL23_vs_PBS.csv; GSE87368_limma_Breve_vs_PBS.csv; GSE87368_limma_WCFS1_vs_BL23.csv; GSE87368_limma_WCFS1_vs_Breve.csv,public_host_response_input,Mouse colon transcriptomics; WCFS1 provides exact-strain LP evidence
+

@@ -1,0 +1,8 @@
+file_name,source_type,role,staged_path,description
+primary_ranker_scores.csv,primary_ranker,model_input,data/primary/primary_ranker_scores.csv,Primary AI/GEM metabolome-restoration ranker score per strain (baseline; preserved read-only)
+translational_priority_ranking.csv,primary_ranker,reference,data/primary/translational_priority_ranking.csv,Original translational ranks incl. rank_overall and rank_among_probiotics (baseline; preserved)
+lp_rank_summary.csv,primary_ranker,reference,data/primary/lp_rank_summary.csv,Baseline LP candidate ranks/scores from the primary translational model
+mechanistic_restorative_scores.csv,primary_ranker,reference,data/primary/mechanistic_restorative_scores.csv,Mechanistic restorative scores (reference only; not re-derived here)
+top30_translational_overall.csv,primary_ranker,reference,data/primary/top30_translational_overall.csv,Baseline top-30 overall translational strains
+top30_translational_probiotic.csv,primary_ranker,reference,data/primary/top30_translational_probiotic.csv,Baseline top-30 probiotic translational strains
+
