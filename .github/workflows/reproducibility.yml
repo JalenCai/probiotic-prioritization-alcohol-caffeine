@@ -9,6 +9,10 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+      - name: Install figure renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends inkscape
       - run: pip install -r environment/requirements.txt
       - run: python scripts/build_manuscript_figures.py
       - run: python scripts/validate_release.py
